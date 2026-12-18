@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Rutty: Rust systems, GitHub Actions runners, Wayland and AR on Linux">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d0f13"/>
+      <stop offset="1" stop-color="#151a22"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.5" r="0.45">
+      <stop offset="0" stop-color="#88c0d0" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#88c0d0" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#88c0d0" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+    <style>
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .name { font-size: 64px; font-weight: 700; fill: #eceff4; letter-spacing: -1px; }
+      .tag  { font-size: 24px; fill: #88c0d0; }
+      .sub  { font-size: 16px; fill: #8a93a3; }
+      .phrase { opacity: 0; animation: cycle 16s infinite; }
+      .p2 { animation-delay: 4s; } .p3 { animation-delay: 8s; } .p4 { animation-delay: 12s; }
+      @keyframes cycle { 0% {opacity:0; transform: translateY(8px);} 3% {opacity:1; transform: translateY(0);} 22% {opacity:1;} 25% {opacity:0;} 100% {opacity:0;} }
+      .cursor { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      .gridmove { animation: drift 20s linear infinite; }
+      @keyframes drift { from { transform: translate(0,0); } to { transform: translate(-40px,-40px); } }
+      .pulse { animation: pulse 4s ease-in-out infinite; transform-origin: 980px 150px; }
+      @keyframes pulse { 50% { transform: scale(1.08); opacity: 0.85; } }
+      @media (prefers-reduced-motion: reduce) { .phrase, .cursor, .gridmove, .pulse { animation: none; } .p1 { opacity: 1; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <g class="gridmove"><rect x="0" y="0" width="1280" height="380" fill="url(#grid)"/></g>
+  <rect width="1200" height="300" rx="18" fill="url(#glow)"/>
+
+  <!-- orbit system: a nod to an old n-body gravity simulator -->
+  <g transform="translate(980 150)">
+    <ellipse rx="150" ry="58" fill="none" stroke="#88c0d0" stroke-opacity="0.18" transform="rotate(-18)"/>
+    <ellipse rx="100" ry="38" fill="none" stroke="#81a1c1" stroke-opacity="0.22" transform="rotate(24)"/>
+    <ellipse rx="62" ry="62" fill="none" stroke="#b48ead" stroke-opacity="0.18"/>
+  </g>
+  <g class="pulse">
+    <circle cx="980" cy="150" r="22" fill="#88c0d0" filter="url(#soft)" opacity="0.6"/>
+    <circle cx="980" cy="150" r="13" fill="#eceff4"/>
+  </g>
+  <g transform="translate(980 150) rotate(-18)">
+    <circle r="7" fill="#88c0d0">
+      <animateMotion dur="9s" repeatCount="indefinite" path="M150,0 A150,58 0 1,1 -150,0 A150,58 0 1,1 150,0"/>
+    </circle>
+  </g>
+  <g transform="translate(980 150) rotate(24)">
+    <circle r="5" fill="#a3be8c">
+      <animateMotion dur="5.5s" repeatCount="indefinite" path="M-100,0 A100,38 0 1,0 100,0 A100,38 0 1,0 -100,0"/>
+    </circle>
+  </g>
+  <g transform="translate(980 150)">
+    <circle r="4" fill="#b48ead">
+      <animateMotion dur="3.6s" repeatCount="indefinite" path="M62,0 A62,62 0 1,1 -62,0 A62,62 0 1,1 62,0"/>
+    </circle>
+  </g>
+
+  <text x="64" y="128" class="mono name">Rutty</text>
+  <text x="64" y="170" class="mono sub">systems software &amp; developer infrastructure · Belgium</text>
+
+  <g class="mono tag">
+    <text x="64" y="226" fill="#5e6779">$</text>
+    <g class="phrase p1"><text x="90" y="226">building cheap GitHub Actions runners</text><rect x="633" y="207" width="12" height="24" fill="#88c0d0" class="cursor"/></g>
+    <g class="phrase p2"><text x="90" y="226">porting Laravel to Rust &amp; Go</text><rect x="503" y="207" width="12" height="24" fill="#88c0d0" class="cursor"/></g>
+    <g class="phrase p3"><text x="90" y="226">a Wayland browser in Rust + GPUI</text><rect x="560" y="207" width="12" height="24" fill="#88c0d0" class="cursor"/></g>
+    <g class="phrase p4"><text x="90" y="226">AR glasses on Linux, spatial Omarchy</text><rect x="618" y="207" width="12" height="24" fill="#88c0d0" class="cursor"/></g>
+  </g>
+</svg>
