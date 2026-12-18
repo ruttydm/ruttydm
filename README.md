@@ -6,8 +6,8 @@ with a fleet of AI coding agents I direct, review and ship with every day.
 **Building now**
 
 - **[Bowerbird](https://bowerbird.si)** ([GitHub](https://github.com/bowerbird-si)): hosted GitHub Actions runners
-  with no plan, no minimum and no caps. Each job runs in a fresh Firecracker virtual machine and is billed by the
-  second. Agent sandboxes run on the same fleet. *(alpha)*
+  with no plan, no minimum and no caps. Each job runs in a fresh virtual machine and is billed by the second.
+  Agent sandboxes on the same meter are next. *(alpha)*
 - **[Laravel for Rust & Laravel Go](https://oss.bowerbird.si)**: 200+ community ports of popular Laravel/PHP
   packages to Rust and Go, with a shared package kit and docs.
   *Community packages, not affiliated with Laravel.*
@@ -23,7 +23,7 @@ with a fleet of AI coding agents I direct, review and ship with every day.
   [quickjs-sandbox](https://github.com/OpenCompanyApp/quickjs-sandbox): capability-limited script runtimes for PHP,
   written in Rust
 
-**Stack:** Rust · Go · PHP/Laravel · TypeScript · Nomad · Firecracker · Hyprland/Wayland
+**Stack:** Rust · Go · PHP/Laravel · TypeScript · Nomad · Hyprland/Wayland
 
 **Elsewhere:** [X @RuttyBuilds](https://x.com/RuttyBuilds) ·
 [LinkedIn](https://www.linkedin.com/in/rutger-de-maeyer/) · [bowerbird.si](https://bowerbird.si)
